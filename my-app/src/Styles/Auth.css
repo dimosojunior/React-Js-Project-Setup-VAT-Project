@@ -1,0 +1,85 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 1rem;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.password-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  flex: 1;
+}
+
+.show-pass-btn {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  background: #eee;
+  border: none;
+  border-radius: 6px;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: #4facfe;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.auth-btn:disabled {
+  background: #a0c4ff;
+  cursor: not-allowed;
+}
+
+.error-msg {
+  color: red;
+  margin-bottom: 0.5rem;
+}
+
+.toggle-text {
+  margin-top: 1rem;
+}
+
+.toggle-link {
+  color: #4facfe;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.swal2-rounded {
+  border-radius: 16px !important;
+  padding: 20px !important;
+}
+
